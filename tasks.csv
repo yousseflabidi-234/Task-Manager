@@ -1,0 +1,5 @@
+id,title,description,status,priority,dueDate
+e3b4320a-c38d-415c-956d-cfbffd16ef30,Java,Projet pour le 22/05,IN_PROGRESS,MEDIUM,2026-05-22
+56d742ba-7eff-433a-adaa-2f5ed72c3123,Web,Developper l'app,IN_PROGRESS,MEDIUM,2026-05-22
+0ba7f09a-b4e2-4d54-b898-c4b599f71ef9,UML,Daig de Classe,DONE,HIGH,2026-05-04
+53d14b36-ec68-4edb-a53d-4d52e55cd766,AI,Revision,TODO,LOW,2026-06-06
